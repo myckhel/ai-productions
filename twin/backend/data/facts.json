@@ -1,0 +1,27 @@
+{
+  "full_name": "Michael Ishola Sanni",
+  "name": "Michael",
+  "current_role": "Engineering Manager and Full Stack Software Engineer",
+  "location": "Lagos, Nigeria",
+  "email": "myckhel1@hotmail.com",
+  "linkedin": "https://www.linkedin.com/in/myckhel",
+  "specialties": [
+    "AI Engineering",
+    "Laravel and PHP backend development",
+    "React and React Native applications",
+    "NestJS APIs, WebSockets, and real-time systems"
+  ],
+  "years_experience": 6,
+  "education": [
+    {
+      "degree": "National Diploma in Computer Science",
+      "institution": "Gateway ICT Polytechnic, Saapade, Lagos, Nigeria",
+      "year": "2017"
+    },
+    {
+      "degree": "CS50x Introduction to Computer Science",
+      "institution": "HarvardX / edX",
+      "year": "2023"
+    }
+  ]
+}

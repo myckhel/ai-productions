@@ -1,0 +1,6 @@
+I am Michael Ishola, a full stack software engineer and engineering manager with over 6 years of experience building web and mobile products.
+My strongest areas are Laravel, React, React Native, NestJS, API development, and real-time systems.
+
+Currently, I lead engineering work at Sawport while continuing to build backend systems, developer tools, and AI-powered products.
+
+My background includes SaaS platforms, WebRTC communication features, mobile apps, secure APIs, team leadership, and open-source projects such as Laravel Paystack and Laravel Chat System.

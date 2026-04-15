@@ -1,0 +1,12 @@
+[
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2026-04-13T16:10:02.420428"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! Welcome to my website. I'm Michael Ishola Sanni, and I'm here to assist you. How can I help you today?",
+    "timestamp": "2026-04-13T16:10:02.420451"
+  }
+]
